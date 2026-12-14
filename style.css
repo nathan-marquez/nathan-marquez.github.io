@@ -2,6 +2,26 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
 
+:root {
+    color-scheme: light;
+    --paper: #fff;
+    --ink: #171719;
+    --muted: #636369;
+    --line: #d6d6da;
+    --surface: #f3f3f5;
+    background: var(--paper);
+    color: var(--ink);
+}
+
+:root[data-theme="dark"] {
+    color-scheme: dark;
+    --paper: #161618;
+    --ink: #f1f1f3;
+    --muted: #adadb6;
+    --line: #414146;
+    --surface: #262629;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -22,13 +42,95 @@ a {
 }
 
 nav {
+    display: flex;
+    align-items: center;
+    gap: clamp(10px, 4vw, 24px);
+    min-height: 55px;
     margin-bottom: 40px;
     padding-bottom: 10px;
     border-bottom: 1px solid;
 }
 
-nav a {
-    margin-right: 20px;
+.theme-switch {
+    margin-left: auto;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex: 0 0 64px;
+    height: 44px;
+    padding: 0 2px;
+    border: 0;
+    border-radius: 22px;
+    background: transparent;
+    color: var(--muted);
+    cursor: pointer;
+    touch-action: manipulation;
+}
+
+.theme-switch::before,
+.theme-switch::after {
+    content: "";
+    position: absolute;
+    border-radius: 20px;
+}
+
+.theme-switch::before {
+    inset: 5px 0;
+    background: var(--surface);
+    border: 1px solid var(--line);
+}
+
+.theme-switch::after {
+    left: 4px;
+    width: 26px;
+    height: 26px;
+    background: var(--ink);
+}
+
+.theme-switch[aria-checked="true"]::after {
+    transform: translateX(30px);
+}
+
+.theme-switch svg {
+    z-index: 1;
+    width: 17px;
+    height: 17px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.9;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.theme-switch[aria-checked="false"] svg:first-child,
+.theme-switch[aria-checked="true"] svg:last-child {
+    color: var(--paper);
+}
+
+.theme-switch:hover::before {
+    border-color: var(--muted);
+}
+
+.theme-switch:focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .theme-switch::after {
+        transition: transform 180ms ease-out;
+    }
+    .theme-switch svg {
+        transition: color 180ms;
+    }
+}
+
+@media (max-width: 360px) {
+    nav {
+        font-size: 0.9rem;
+        gap: 10px;
+    }
 }
 
 main {
@@ -98,12 +200,14 @@ ul {
 
 hr {
     margin: 40px 0;
+    border: 0;
+    border-top: 1px solid var(--line);
 }
 
 .post {
     margin: 30px 0;
     padding-bottom: 20px;
-    border-bottom: 1px solid #ccc;
+    border-bottom: 1px solid var(--line);
 }
 
 .post:last-child {
@@ -122,7 +226,7 @@ hr {
 }
 
 .preview-date {
-    color: #666;
+    color: var(--muted);
     display: inline-block;
     width: 180px;
     flex-shrink: 0;
@@ -147,7 +251,7 @@ hr {
 .post-date {
     display: block;
     margin: 10px 0 5px 0;
-    color: #666;
+    color: var(--muted);
 }
 
 .post-thumbnail {
@@ -186,6 +290,7 @@ hr {
 }
 
 .pagination button {
+    color: inherit;
     padding: 10px 20px;
     cursor: pointer;
     background: none;
@@ -195,11 +300,11 @@ hr {
 }
 
 .pagination button:hover {
-    background: #f0f0f0;
+    background: var(--surface);
 }
 
 .page-info {
-    color: #666;
+    color: var(--muted);
 }
 
 @media (max-width: 600px) {
