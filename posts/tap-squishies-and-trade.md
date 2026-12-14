@@ -2,7 +2,7 @@
 date: 2026-10-03
 ---
 
-# Tap Squishies and Trade
+# Tap Squishies and Trade - 11M+ visits and a lot of squishies
 
 ![Playing with a squishy and opening a blind box in Tap Squishies and Trade](media/tap-squishies-and-trade/squishy-foreground.mp4)
 
