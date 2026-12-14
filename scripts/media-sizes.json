@@ -120,6 +120,84 @@
     "previewBytes": 181432
   },
   {
+    "source": "media/soul-hero/boss-fight.webp",
+    "originalBytes": 130866,
+    "optimizedBytes": 130866,
+    "previewBytes": null
+  },
+  {
+    "source": "media/soul-hero/cave.webp",
+    "originalBytes": 125748,
+    "optimizedBytes": 125748,
+    "previewBytes": null
+  },
+  {
+    "source": "media/soul-hero/creator-hub.webp",
+    "originalBytes": 22052,
+    "optimizedBytes": 22052,
+    "previewBytes": null
+  },
+  {
+    "source": "media/soul-hero/fan-art-limbus.webp",
+    "originalBytes": 50732,
+    "optimizedBytes": 50732,
+    "previewBytes": null
+  },
+  {
+    "source": "media/soul-hero/fan-art-new-players.webp",
+    "originalBytes": 85902,
+    "optimizedBytes": 85902,
+    "previewBytes": null
+  },
+  {
+    "source": "media/soul-hero/fan-art-throne.webp",
+    "originalBytes": 52472,
+    "optimizedBytes": 52472,
+    "previewBytes": null
+  },
+  {
+    "source": "media/soul-hero/monty.webp",
+    "originalBytes": 112646,
+    "optimizedBytes": 112646,
+    "previewBytes": null
+  },
+  {
+    "source": "media/soul-hero/roblox-listing.webp",
+    "originalBytes": 34632,
+    "optimizedBytes": 34632,
+    "previewBytes": null
+  },
+  {
+    "source": "media/soul-hero/sky-temple-foreground.mp4",
+    "originalBytes": 2163499,
+    "optimizedBytes": 2163499,
+    "previewBytes": 804947
+  },
+  {
+    "source": "media/soul-hero/sky-temple.webp",
+    "originalBytes": 83678,
+    "optimizedBytes": 83678,
+    "previewBytes": null
+  },
+  {
+    "source": "media/soul-hero/summon-flash.webp",
+    "originalBytes": 94644,
+    "optimizedBytes": 94644,
+    "previewBytes": null
+  },
+  {
+    "source": "media/soul-hero/vesper.mp4",
+    "originalBytes": 2954142,
+    "optimizedBytes": 2954142,
+    "previewBytes": null
+  },
+  {
+    "source": "media/soul-hero/victory.webp",
+    "originalBytes": 126060,
+    "optimizedBytes": 126060,
+    "previewBytes": null
+  },
+  {
     "source": "media/soupy/eval.mp4",
     "originalBytes": 43678349,
     "optimizedBytes": 861567,
@@ -130,6 +208,66 @@
     "originalBytes": 44383031,
     "optimizedBytes": 2515272,
     "previewBytes": 45036
+  },
+  {
+    "source": "media/tap-squishies-and-trade/collection.mp4",
+    "originalBytes": 293504,
+    "optimizedBytes": 293504,
+    "previewBytes": null
+  },
+  {
+    "source": "media/tap-squishies-and-trade/creator-hub.webp",
+    "originalBytes": 26634,
+    "optimizedBytes": 26634,
+    "previewBytes": null
+  },
+  {
+    "source": "media/tap-squishies-and-trade/first-pull.webp",
+    "originalBytes": 43900,
+    "optimizedBytes": 43900,
+    "previewBytes": null
+  },
+  {
+    "source": "media/tap-squishies-and-trade/glitter.webp",
+    "originalBytes": 16712,
+    "optimizedBytes": 16712,
+    "previewBytes": null
+  },
+  {
+    "source": "media/tap-squishies-and-trade/green-dumpling.webp",
+    "originalBytes": 56160,
+    "optimizedBytes": 56160,
+    "previewBytes": null
+  },
+  {
+    "source": "media/tap-squishies-and-trade/keycap.webp",
+    "originalBytes": 13554,
+    "optimizedBytes": 13554,
+    "previewBytes": null
+  },
+  {
+    "source": "media/tap-squishies-and-trade/roblox-listing.webp",
+    "originalBytes": 30740,
+    "optimizedBytes": 30740,
+    "previewBytes": null
+  },
+  {
+    "source": "media/tap-squishies-and-trade/squishy-foreground.mp4",
+    "originalBytes": 362623,
+    "optimizedBytes": 362623,
+    "previewBytes": 190710
+  },
+  {
+    "source": "media/tap-squishies-and-trade/trade-mat.webp",
+    "originalBytes": 60828,
+    "optimizedBytes": 60828,
+    "previewBytes": null
+  },
+  {
+    "source": "media/tap-squishies-and-trade/upgrades.webp",
+    "originalBytes": 35128,
+    "optimizedBytes": 35128,
+    "previewBytes": null
   },
   {
     "source": "media/trendscope.png",

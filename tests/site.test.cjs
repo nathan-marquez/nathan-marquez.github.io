@@ -31,19 +31,25 @@ test('homepage shows four recent links without fetching video media', async () =
     assert.ok(profile.getAttribute('srcset').includes('500w'));
 });
 
-test('portfolio preserves five/four pagination, media covers, links and ordering', async () => {
+const posts = JSON.parse(readFileSync('posts.json', 'utf8'));
+
+test('portfolio paginates five posts at a time in index order with valid media covers', async () => {
     const w = await page('portfolio.html');
-    assert.equal(w.document.querySelectorAll('.post').length, 5);
-    assert.ok(w.document.querySelector('h3').textContent.startsWith('Soupy'));
-    for (const video of w.document.querySelectorAll('video')) assert.ok(existsSync(video.getAttribute('poster')));
-    w.document.querySelector('#pagination button').click();
-    await tick();
-    assert.equal(w.document.querySelectorAll('.post').length, 4);
-    assert.ok(w.document.querySelector('h3').textContent.startsWith('Ploopy'));
-    assert.ok(w.document.querySelector('#pagination').textContent.includes('Page 2 of 2'));
+    const pageCount = Math.ceil(posts.length / 5);
+    for (let i = 0; i < pageCount; i++) {
+        const links = [...w.document.querySelectorAll('.post h3 a')];
+        assert.deepEqual(links.map(a => new URL(a.href).searchParams.get('file')),
+            posts.slice(i * 5, i * 5 + 5).map(name => 'posts/' + name));
+        for (const video of w.document.querySelectorAll('video')) assert.ok(existsSync(video.getAttribute('poster')));
+        if (pageCount > 1) assert.equal(w.document.querySelector('.page-info').textContent, `Page ${i + 1} of ${pageCount}`);
+        if (i + 1 < pageCount) {
+            w.document.querySelector('#pagination button:last-child').click();
+            await tick();
+        }
+    }
 });
 
-for (const post of JSON.parse(readFileSync('posts.json', 'utf8'))) {
+for (const post of posts) {
     test(`post ${post} renders with real Marked and valid optimized assets`, async () => {
         const w = await page('post.html', `?file=posts/${post}&from=portfolio.html`);
         assert.equal(w.document.querySelectorAll('article h1').length >= 1, true);

@@ -45,6 +45,31 @@ article video {
     height: auto;
 }
 
+/* Linked screenshots in a single Markdown paragraph form a gallery. */
+article p:has(> a:first-child > img) {
+    display: grid;
+    gap: 16px;
+    margin: 20px 0;
+}
+
+article p > a > img {
+    display: block;
+    width: 100%;
+    border-radius: 6px;
+}
+
+@media (min-width: 581px) {
+    article p:has(> a:nth-child(2) > img) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    article p > a:nth-child(3):last-child:has(> img) {
+        grid-column: 1 / -1;
+        width: min(100%, 560px);
+        justify-self: center;
+    }
+}
+
 .profile-pic {
     display: block;
     margin: 20px 0;

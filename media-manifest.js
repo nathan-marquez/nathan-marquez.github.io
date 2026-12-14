@@ -145,6 +145,98 @@ window.siteMedia = {
     "height": 360,
     "preview": "media/optimized/small_acadia.e73c03f762-preview.mp4"
   },
+  "media/soul-hero/boss-fight.webp": {
+    "kind": "image",
+    "src": "media/soul-hero/boss-fight.webp",
+    "width": 1440,
+    "height": 848,
+    "srcset": "media/soul-hero/boss-fight.webp 1440w"
+  },
+  "media/soul-hero/cave.webp": {
+    "kind": "image",
+    "src": "media/soul-hero/cave.webp",
+    "width": 1371,
+    "height": 1100,
+    "srcset": "media/soul-hero/cave.webp 1371w"
+  },
+  "media/soul-hero/creator-hub.webp": {
+    "kind": "image",
+    "src": "media/soul-hero/creator-hub.webp",
+    "width": 761,
+    "height": 504,
+    "srcset": "media/soul-hero/creator-hub.webp 761w"
+  },
+  "media/soul-hero/fan-art-limbus.webp": {
+    "kind": "image",
+    "src": "media/soul-hero/fan-art-limbus.webp",
+    "width": 934,
+    "height": 702,
+    "srcset": "media/soul-hero/fan-art-limbus.webp 934w"
+  },
+  "media/soul-hero/fan-art-new-players.webp": {
+    "kind": "image",
+    "src": "media/soul-hero/fan-art-new-players.webp",
+    "width": 702,
+    "height": 702,
+    "srcset": "media/soul-hero/fan-art-new-players.webp 702w"
+  },
+  "media/soul-hero/fan-art-throne.webp": {
+    "kind": "image",
+    "src": "media/soul-hero/fan-art-throne.webp",
+    "width": 702,
+    "height": 702,
+    "srcset": "media/soul-hero/fan-art-throne.webp 702w"
+  },
+  "media/soul-hero/monty.webp": {
+    "kind": "image",
+    "src": "media/soul-hero/monty.webp",
+    "width": 1440,
+    "height": 932,
+    "srcset": "media/soul-hero/monty.webp 1440w"
+  },
+  "media/soul-hero/roblox-listing.webp": {
+    "kind": "image",
+    "src": "media/soul-hero/roblox-listing.webp",
+    "width": 984,
+    "height": 517,
+    "srcset": "media/soul-hero/roblox-listing.webp 984w"
+  },
+  "media/soul-hero/sky-temple-foreground.mp4": {
+    "kind": "video",
+    "src": "media/soul-hero/sky-temple-foreground.mp4",
+    "poster": "media/soul-hero/poster.webp",
+    "width": 968,
+    "height": 602,
+    "preview": "media/optimized/soul-hero/sky-temple-foreground.218269acf3-preview.mp4"
+  },
+  "media/soul-hero/sky-temple.webp": {
+    "kind": "image",
+    "src": "media/soul-hero/sky-temple.webp",
+    "width": 1440,
+    "height": 801,
+    "srcset": "media/soul-hero/sky-temple.webp 1440w"
+  },
+  "media/soul-hero/summon-flash.webp": {
+    "kind": "image",
+    "src": "media/soul-hero/summon-flash.webp",
+    "width": 1440,
+    "height": 932,
+    "srcset": "media/soul-hero/summon-flash.webp 1440w"
+  },
+  "media/soul-hero/vesper.mp4": {
+    "kind": "video",
+    "src": "media/soul-hero/vesper.mp4",
+    "poster": "media/soul-hero/vesper.webp",
+    "width": 968,
+    "height": 602
+  },
+  "media/soul-hero/victory.webp": {
+    "kind": "image",
+    "src": "media/soul-hero/victory.webp",
+    "width": 1440,
+    "height": 869,
+    "srcset": "media/soul-hero/victory.webp 1440w"
+  },
   "media/soupy/eval.mp4": {
     "kind": "video",
     "src": "media/optimized/soupy/eval.02c294999c-full.mp4",
@@ -159,6 +251,77 @@ window.siteMedia = {
     "width": 1280,
     "height": 806,
     "preview": "media/optimized/soupy/soupy_demo.5b93bd1ec7-preview.mp4"
+  },
+  "media/tap-squishies-and-trade/collection.mp4": {
+    "kind": "video",
+    "src": "media/tap-squishies-and-trade/collection.mp4",
+    "poster": "media/tap-squishies-and-trade/collection.webp",
+    "width": 968,
+    "height": 602
+  },
+  "media/tap-squishies-and-trade/creator-hub.webp": {
+    "kind": "image",
+    "src": "media/tap-squishies-and-trade/creator-hub.webp",
+    "width": 761,
+    "height": 504,
+    "srcset": "media/tap-squishies-and-trade/creator-hub.webp 761w"
+  },
+  "media/tap-squishies-and-trade/first-pull.webp": {
+    "kind": "image",
+    "src": "media/tap-squishies-and-trade/first-pull.webp",
+    "width": 1440,
+    "height": 901,
+    "srcset": "media/tap-squishies-and-trade/first-pull.webp 1440w"
+  },
+  "media/tap-squishies-and-trade/glitter.webp": {
+    "kind": "image",
+    "src": "media/tap-squishies-and-trade/glitter.webp",
+    "width": 840,
+    "height": 551,
+    "srcset": "media/tap-squishies-and-trade/glitter.webp 840w"
+  },
+  "media/tap-squishies-and-trade/green-dumpling.webp": {
+    "kind": "image",
+    "src": "media/tap-squishies-and-trade/green-dumpling.webp",
+    "width": 1440,
+    "height": 901,
+    "srcset": "media/tap-squishies-and-trade/green-dumpling.webp 1440w"
+  },
+  "media/tap-squishies-and-trade/keycap.webp": {
+    "kind": "image",
+    "src": "media/tap-squishies-and-trade/keycap.webp",
+    "width": 496,
+    "height": 416,
+    "srcset": "media/tap-squishies-and-trade/keycap.webp 496w"
+  },
+  "media/tap-squishies-and-trade/roblox-listing.webp": {
+    "kind": "image",
+    "src": "media/tap-squishies-and-trade/roblox-listing.webp",
+    "width": 984,
+    "height": 450,
+    "srcset": "media/tap-squishies-and-trade/roblox-listing.webp 984w"
+  },
+  "media/tap-squishies-and-trade/squishy-foreground.mp4": {
+    "kind": "video",
+    "src": "media/tap-squishies-and-trade/squishy-foreground.mp4",
+    "poster": "media/tap-squishies-and-trade/poster.webp",
+    "width": 968,
+    "height": 602,
+    "preview": "media/optimized/tap-squishies-and-trade/squishy-foreground.c0454a97ca-preview.mp4"
+  },
+  "media/tap-squishies-and-trade/trade-mat.webp": {
+    "kind": "image",
+    "src": "media/tap-squishies-and-trade/trade-mat.webp",
+    "width": 1440,
+    "height": 901,
+    "srcset": "media/tap-squishies-and-trade/trade-mat.webp 1440w"
+  },
+  "media/tap-squishies-and-trade/upgrades.webp": {
+    "kind": "image",
+    "src": "media/tap-squishies-and-trade/upgrades.webp",
+    "width": 1440,
+    "height": 901,
+    "srcset": "media/tap-squishies-and-trade/upgrades.webp 1440w"
   },
   "media/trendscope.png": {
     "kind": "image",

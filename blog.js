@@ -155,7 +155,8 @@ async function loadPosts(limit = null, page = 1) {
                 const formattedDate = date ? new Date(date).toLocaleDateString('en-US', { 
                     year: 'numeric', 
                     month: 'long', 
-                    day: 'numeric' 
+                    day: 'numeric',
+                    timeZone: 'UTC'
                 }) : '';
                 
                 if (isPreview) {
